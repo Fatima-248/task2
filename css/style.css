@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body { 
+    font-family: "Lato", sans-serif;
+    background-color: #f9f9f9;
+} 
+a {
+    text-decoration: none;
+}
+.header {
+    text-align: center;
+    padding: 20px;
+}
+.header .starter h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #222;
+}
+.header .starter p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+}
+.boxes {
+    padding: 0;
+    margin: 10px;
+    float: right;
+    background-color: #fff;
+    border: 2px solid #eee;
+    border-radius: 15px;
+    width: 30%;
+    position: relative;
+}
+
+.header .boxes img {
+    width: 100%;
+    height: 220px;
+    display: block;
+    border-radius: 15px;
+}
+
+.boxes h2, 
+.boxes p {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    display: none;
+    z-index: 1; 
+}
+
+.boxes h2 {
+    bottom: 40px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.boxes p {
+    bottom: 0;
+    font-size: 14px;
+}
+
+.boxes::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0; 
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 0;
+}
+
+.boxes:hover::before {
+    height: 100px; 
+}
+.boxes:hover h2,
+.boxes:hover p {
+    display: block;
+}
+
+.clear {
+    clear: both;
+}
